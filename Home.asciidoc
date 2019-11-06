@@ -1,0 +1,3 @@
+Welcome to the https://github.com/Cristie/Bootstrap-edX[Bootstrap-edX] wiki.
+
+Copyright (c) Christine Sindelar. All Rights Reserved.
